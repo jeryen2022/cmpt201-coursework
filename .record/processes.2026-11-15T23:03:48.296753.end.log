@@ -1,0 +1,5 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+cmpt201        1  0.0  0.1  14172  7836 pts/0    Ss   23:00   0:01 zsh --login
+cmpt201     1197  0.0  0.0   2904  2104 pts/0    S+   23:03   0:00 /home/cmpt201/.local/bin/record
+cmpt201     1198  0.0  0.6 109984 24392 pts/0    S+   23:03   0:00 /home/cmpt201/.local/bin/record
+cmpt201     6289  0.0  0.1  13488  4520 pts/0    R+   23:31   0:00 ps aux

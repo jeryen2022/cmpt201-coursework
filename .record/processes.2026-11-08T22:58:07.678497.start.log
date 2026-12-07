@@ -1,0 +1,15 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+cmpt201        1  0.2  0.1  14160  7672 pts/0    Ss   22:53   0:00 zsh --login
+cmpt201      143  0.0  0.0   2904  2124 pts/0    S+   22:55   0:00 /home/cmpt201/.local/bin/record
+cmpt201      144  0.1  0.5 109312 23412 pts/0    Sl+  22:55   0:00 /home/cmpt201/.local/bin/record
+cmpt201      149  0.2  0.5 108604 23232 pts/0    Sl+  22:55   0:00 /usr/bin/python3 /usr/bin/asciinema rec --idle-time-limit=60 --stdin --quiet /tmp/.record/input.0.2026-11-08T22:55:03.125041
+cmpt201      151  0.0  0.3  34840 15904 pts/0    S+   22:55   0:00 /usr/bin/python3 /usr/bin/asciinema rec --idle-time-limit=60 --stdin --quiet /tmp/.record/input.0.2026-11-08T22:55:03.125041
+cmpt201      152  0.0  0.4  35120 16776 pts/0    S+   22:55   0:00 /usr/bin/python3 /usr/bin/asciinema rec --idle-time-limit=60 --stdin --quiet /tmp/.record/input.0.2026-11-08T22:55:03.125041
+cmpt201      153  0.0  0.0   2808  1932 pts/1    Ss   22:55   0:00 sh -c /usr/bin/zsh
+cmpt201      154  0.2  0.1  14152  7784 pts/1    S    22:55   0:00 /usr/bin/zsh
+cmpt201      370  0.0  0.2  17216  8660 pts/1    S+   22:56   0:00 /usr/bin/nvim lab7.c
+cmpt201      373  0.9  0.4  26432 19820 ?        Ss   22:56   0:01 /usr/bin/nvim --embed lab7.c
+cmpt201      384  4.1  0.1  14160  7700 pts/2    Ss   22:57   0:00 zsh --login
+cmpt201      519 41.6  0.0   2904  2128 pts/2    S+   22:58   0:00 /home/cmpt201/.local/bin/record
+cmpt201      520 91.6  0.5 109296 23472 pts/2    S+   22:58   0:00 /home/cmpt201/.local/bin/record
+cmpt201      523  0.0  0.1  13488  4576 pts/2    R+   22:58   0:00 ps aux
